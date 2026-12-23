@@ -27,13 +27,14 @@
 
 <table>
   <tr>
-    <td align="center" valign="top"><strong>ローカル音声ライブラリ（リスト表示）</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-list.png?raw=true" alt="ローカル音声ライブラリ（リスト表示）" width="195"></td>
-    <td align="center" valign="top"><strong>ローカル音声ライブラリ（グリッド表示）</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-grid.png?raw=true" alt="ローカル音声ライブラリ（グリッド表示）" width="195"></td>
-    <td align="center" valign="top"><strong>作品詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-work-details.png?raw=true" alt="作品詳細" width="195"></td>
+    <td align="center" valign="top"><strong>作品一覧（リスト）</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-list.png?raw=true" alt="作品一覧（リスト）" width="195"></td>
+    <td align="center" valign="top"><strong>作品一覧（グリッド）</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-grid.png?raw=true" alt="作品一覧（グリッド）" width="195"></td>
     <td align="center" valign="top"><strong>プレイリスト</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playlist.png?raw=true" alt="プレイリスト" width="195"></td>
+    <td align="center" valign="top"><strong>マイページ</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-my-page.png?raw=true" alt="マイページ" width="195"></td>
   </tr>
   <tr>
-    <td colspan="4" align="center" valign="top"><strong>再生詳細（横画面）</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-landscape.png?raw=true" alt="再生詳細（横画面）" width="780"></td>
+    <td align="center" valign="top"><strong>縦画面での再生</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-portrait.png?raw=true" alt="縦画面での再生" width="195"></td>
+    <td colspan="3" align="center" valign="top"><strong>横画面での再生</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-landscape.png?raw=true" alt="横画面での再生" width="585"></td>
   </tr>
 </table>
 
@@ -41,12 +42,15 @@
 
 <table>
   <tr>
-    <td align="center" valign="top"><strong>ローカル音声ライブラリ（リスト表示）と作品詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-list.png?raw=true" alt="ローカル音声ライブラリ（リスト表示）と作品詳細" width="390"></td>
-    <td align="center" valign="top"><strong>ローカル音声ライブラリ（グリッド表示）と作品詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-grid.png?raw=true" alt="ローカル音声ライブラリ（グリッド表示）と作品詳細" width="390"></td>
+    <td align="center" valign="top"><strong>作品一覧（リスト）と作品詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-list.png?raw=true" alt="作品一覧（リスト）と作品詳細" width="390"></td>
+    <td align="center" valign="top"><strong>作品一覧（グリッド）と作品詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-grid.png?raw=true" alt="作品一覧（グリッド）と作品詳細" width="390"></td>
   </tr>
   <tr>
     <td align="center" valign="top"><strong>プレイリストと作品詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playlist.png?raw=true" alt="プレイリストと作品詳細" width="390"></td>
-    <td align="center" valign="top"><strong>再生詳細</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playback-details.png?raw=true" alt="再生詳細" width="390"></td>
+    <td align="center" valign="top"><strong>再生画面と字幕</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playback-details.png?raw=true" alt="再生画面と字幕" width="390"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top"><strong>マイページ · ランダムおすすめと再生時間</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-my-page.png?raw=true" alt="マイページ · ランダムおすすめと再生時間" width="780"></td>
   </tr>
 </table>
 
@@ -111,7 +115,8 @@
 
 下部メニューと横画面サイドバーの両方で、「プレイリスト」の後に「マイページ」と「設定」を個別に配置します。「設定 → 一般 → ページ表示」で「マイページ」を非表示にでき、表示中の「マイページ」と「設定」はどちらも起動ページに設定できます。下部メニューのボタンは利用可能な幅を均等に分割します。
 
-- **再生時間**：ローカル作品とオンライン作品の実際の再生時間を、日・週・月・四半期・年ごとに集計します。同時再生を重複計上せず、一時停止やバッファリング中は加算しません。倍速でも経過時間は増幅せず、古い履歴から過去の再生時間を推測しません。
+- **ランダムおすすめ** マイページでおすすめの作品をそのまま再生できます。カード右上の更新ボタンで別の作品に切り替えられます。
+- **再生時間**：ローカル作品とオンライン作品の実際の再生時間を、日・週・月・年ごとに集計します。同時再生を重複計上せず、一時停止やバッファリング中は加算しません。倍速でも経過時間は増幅せず、古い履歴から過去の再生時間を推測しません。
 - **棒グラフとヒートマップ**：日付行の右側で切り替え、前回の選択を記憶します。ヒートマップは表示領域に合わせてマスを拡大し、固定 7 行で配置します。最新の期間は右下に表示し、テーマカラーの濃淡で再生時間を表します。
 - **日付と正確な時間**：日付を押すと入力して選択でき、グラフは横スクロールで過去を確認できます。棒やマスを選ぶと日付範囲と正確な再生時間を表示します。Windows はマウスホバー、ドラッグ、ホイール、タッチパッドにも対応します。
 - **再生履歴**：ローカル・オンライン作品を最近の再生順に縦一覧で表示します。1 ページは 10 件で、ページ番号から表示範囲内のページに直接移動できます。Android では左スワイプ、Windows では右クリックで削除し、直後に元に戻せます。削除しても累計再生時間は変わりません。項目を選ぶと作品詳細を開き、利用できるローカル版を優先します。ローカル作品名は名前の表示設定に従います。

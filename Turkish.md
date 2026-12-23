@@ -27,13 +27,14 @@ Resmi sürümler yalnızca GitHub Releases üzerinden dağıtılır. Uygulama ma
 
 <table>
   <tr>
-    <td align="center" valign="top"><strong>Yerel ses kitaplığı (liste görünümü)</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-list.png?raw=true" alt="Yerel ses kitaplığı (liste görünümü)" width="195"></td>
-    <td align="center" valign="top"><strong>Yerel ses kitaplığı (ızgara görünümü)</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-grid.png?raw=true" alt="Yerel ses kitaplığı (ızgara görünümü)" width="195"></td>
-    <td align="center" valign="top"><strong>Eser ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-work-details.png?raw=true" alt="Eser ayrıntıları" width="195"></td>
+    <td align="center" valign="top"><strong>Kitaplık listesi</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-list.png?raw=true" alt="Kitaplık listesi" width="195"></td>
+    <td align="center" valign="top"><strong>Kitaplık ızgarası</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-grid.png?raw=true" alt="Kitaplık ızgarası" width="195"></td>
     <td align="center" valign="top"><strong>Çalma listesi</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playlist.png?raw=true" alt="Çalma listesi" width="195"></td>
+    <td align="center" valign="top"><strong>Ben</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-my-page.png?raw=true" alt="Ben" width="195"></td>
   </tr>
   <tr>
-    <td colspan="4" align="center" valign="top"><strong>Oynatma ayrıntıları (yatay)</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-landscape.png?raw=true" alt="Oynatma ayrıntıları (yatay)" width="780"></td>
+    <td align="center" valign="top"><strong>Dikey oynatıcı</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-portrait.png?raw=true" alt="Dikey oynatıcı" width="195"></td>
+    <td colspan="3" align="center" valign="top"><strong>Yatay oynatıcı</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-landscape.png?raw=true" alt="Yatay oynatıcı" width="585"></td>
   </tr>
 </table>
 
@@ -41,12 +42,15 @@ Resmi sürümler yalnızca GitHub Releases üzerinden dağıtılır. Uygulama ma
 
 <table>
   <tr>
-    <td align="center" valign="top"><strong>Yerel ses kitaplığı (liste görünümü) ve eser ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-list.png?raw=true" alt="Yerel ses kitaplığı (liste görünümü) ve eser ayrıntıları" width="390"></td>
-    <td align="center" valign="top"><strong>Yerel ses kitaplığı (ızgara görünümü) ve eser ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-grid.png?raw=true" alt="Yerel ses kitaplığı (ızgara görünümü) ve eser ayrıntıları" width="390"></td>
+    <td align="center" valign="top"><strong>Kitaplık listesi ve eser ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-list.png?raw=true" alt="Kitaplık listesi ve eser ayrıntıları" width="390"></td>
+    <td align="center" valign="top"><strong>Kitaplık ızgarası ve eser ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-grid.png?raw=true" alt="Kitaplık ızgarası ve eser ayrıntıları" width="390"></td>
   </tr>
   <tr>
     <td align="center" valign="top"><strong>Çalma listesi ve eser ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playlist.png?raw=true" alt="Çalma listesi ve eser ayrıntıları" width="390"></td>
-    <td align="center" valign="top"><strong>Oynatma ayrıntıları</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playback-details.png?raw=true" alt="Oynatma ayrıntıları" width="390"></td>
+    <td align="center" valign="top"><strong>Oynatıcı ve altyazılar</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playback-details.png?raw=true" alt="Oynatıcı ve altyazılar" width="390"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top"><strong>Ben · Rastgele öneri ve dinleme süresi</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-my-page.png?raw=true" alt="Ben · Rastgele öneri ve dinleme süresi" width="780"></td>
   </tr>
 </table>
 
@@ -105,11 +109,12 @@ Eser bilgileri; seçilen kapak, zaman çizelgesi işaretçileri ve bölüm döng
 - Android Doze ve üretici arka plan kısıtlamaları uzun dinleme oturumlarını yine de etkileyebilir. İzinler ve arka plan altında pil optimizasyonunu ve arka plan izinlerini gözden geçirin. WakeLock'lar sistem kısıtlamalarını aşamaz.
 - Windows bekleyen zamanlayıcı görevlerini geçerli kullanıcının Görev Zamanlayıcısı aracılığıyla geri yükler. Uykudan uyanma donanıma ve güç ilkesine bağlıdır. **Bilgisayar kapalıyken uyandırma ve oturum kapalıyken oynatma desteklenmez.**
 
-### Benim: dinleme istatistikleri, geçmiş ve ilgi alanları
+### Ben: dinleme istatistikleri, geçmiş ve ilgi alanları
 
-Hem alt menü hem de yatay kenar çubuğu, Çalma Listeleri'nden sonra ayrı Benim ve Ayarlar girişleri sağlar. Ayarlar → Genel → Sayfa görünümü, Benim'i gizlemeye olanak tanır. Görünür durumdaki Benim veya Ayarlar sayfası başlangıç sayfası olarak ayarlanabilir. Alt menü düğmeleri kullanılabilir genişliği eşit olarak paylaşır.
+Hem alt menü hem de yatay kenar çubuğu, Çalma Listeleri'nden sonra ayrı Ben ve Ayarlar girişleri sağlar. Ayarlar → Genel → Sayfa görünümü, Ben'i gizlemeye olanak tanır. Görünür durumdaki Ben veya Ayarlar sayfası başlangıç sayfası olarak ayarlanabilir. Alt menü düğmeleri kullanılabilir genişliği eşit olarak paylaşır.
 
-- **Dinleme süresi**: Gün, hafta, ay, çeyrek veya yıla göre yerel ve çevrimiçi eserlerdeki gerçek dinleme süresini görüntüleyin. Eşzamanlı oturumlar bir kez sayılır; duraklatmalar ve arabelleğe almalar sayılmaz ve oynatma hızı geçen süreyi çarpmaz. Eski geçmiş, geçmiş dinleme toplamlarını uydurmak için kullanılmaz.
+- **Rastgele öneri** Ben sayfasında önerilen eseri doğrudan oynatın. Başka bir öneri için kartın sağ üst köşesindeki yenile düğmesini seçin.
+- **Dinleme süresi**: Gün, hafta, ay veya yıla göre yerel ve çevrimiçi eserlerdeki gerçek dinleme süresini görüntüleyin. Eşzamanlı oturumlar bir kez sayılır; duraklatmalar ve arabelleğe almalar sayılmaz ve oynatma hızı geçen süreyi çarpmaz. Eski geçmiş, geçmiş dinleme toplamlarını uydurmak için kullanılmaz.
 - **Çubuk grafik ve ısı haritası**: Tarih satırının sağındaki stilleri değiştirin; son seçim hatırlanır. Isı haritası kullanılabilir alanı en son dönem sağ altta olacak şekilde yedi satırlık daha büyük hücrelerle doldurur. Renk yoğunluğu temayı takip eder ve dinleme süresiyle artar.
 - **Tarihler ve kesin süreler**: Seçime girmek için tarihe tıklayın ve geçmiş dönemler boyunca yatay olarak kaydırın. Tarih aralığını ve kesin süreyi görmek için bir çubuk veya hücre seçin. Windows ayrıca üzerine gelme ayrıntılarını, fareyle sürüklemeyi, tekerlek kaydırmayı ve dokunmatik yüzey kaydırmayı destekler.
 - **Dinleme geçmişi**: Yerel ve çevrimiçi eserler, en yenisi ilk sırada olacak şekilde sayfa başına on tane dikey bir listede görünür. Görüntülenen aralık içinde atlamak için sayfa numarasını seçin. Bir girişi silmek için Android'de sola kaydırın veya Windows'ta sağ tıklayın, ardından geri yüklemek için Geri Al'ı kullanın. Dinleme toplamları korunur. Bir girişi seçmek eser ayrıntılarını açar ve mevcut bir yerel kopyaya öncelik verir. Yerel başlıklar yerel ad görüntüleme ayarını takip eder.

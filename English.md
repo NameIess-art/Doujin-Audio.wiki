@@ -27,13 +27,14 @@ Official releases are distributed only through GitHub Releases. App-store AAB pa
 
 <table>
   <tr>
-    <td align="center" valign="top"><strong>Local audio library (list view)</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-list.png?raw=true" alt="Local audio library (list view)" width="195"></td>
-    <td align="center" valign="top"><strong>Local audio library (grid view)</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-grid.png?raw=true" alt="Local audio library (grid view)" width="195"></td>
-    <td align="center" valign="top"><strong>Work details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-work-details.png?raw=true" alt="Work details" width="195"></td>
+    <td align="center" valign="top"><strong>Library list</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-list.png?raw=true" alt="Library list" width="195"></td>
+    <td align="center" valign="top"><strong>Library grid</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-local-library-grid.png?raw=true" alt="Library grid" width="195"></td>
     <td align="center" valign="top"><strong>Playlist</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playlist.png?raw=true" alt="Playlist" width="195"></td>
+    <td align="center" valign="top"><strong>Me</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-my-page.png?raw=true" alt="Me" width="195"></td>
   </tr>
   <tr>
-    <td colspan="4" align="center" valign="top"><strong>Playback details (landscape)</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-landscape.png?raw=true" alt="Playback details (landscape)" width="780"></td>
+    <td align="center" valign="top"><strong>Portrait player</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-portrait.png?raw=true" alt="Portrait player" width="195"></td>
+    <td colspan="3" align="center" valign="top"><strong>Landscape player</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/android-playback-landscape.png?raw=true" alt="Landscape player" width="585"></td>
   </tr>
 </table>
 
@@ -41,12 +42,15 @@ Official releases are distributed only through GitHub Releases. App-store AAB pa
 
 <table>
   <tr>
-    <td align="center" valign="top"><strong>Local audio library (list view) and work details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-list.png?raw=true" alt="Local audio library (list view) and work details" width="390"></td>
-    <td align="center" valign="top"><strong>Local audio library (grid view) and work details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-grid.png?raw=true" alt="Local audio library (grid view) and work details" width="390"></td>
+    <td align="center" valign="top"><strong>Library list and work details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-list.png?raw=true" alt="Library list and work details" width="390"></td>
+    <td align="center" valign="top"><strong>Library grid and work details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-local-library-grid.png?raw=true" alt="Library grid and work details" width="390"></td>
   </tr>
   <tr>
     <td align="center" valign="top"><strong>Playlist and work details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playlist.png?raw=true" alt="Playlist and work details" width="390"></td>
-    <td align="center" valign="top"><strong>Playback details</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playback-details.png?raw=true" alt="Playback details" width="390"></td>
+    <td align="center" valign="top"><strong>Player and subtitles</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-playback-details.png?raw=true" alt="Player and subtitles" width="390"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top"><strong>Me · Random pick and listening time</strong><br><img src="https://github.com/NameIess-art/Doujin-Audio/blob/main/docs/screenshots/windows-my-page.png?raw=true" alt="Me · Random pick and listening time" width="780"></td>
   </tr>
 </table>
 
@@ -107,11 +111,12 @@ Work information is stored in `doujin-audio.json` inside the folder, including t
 - Android Doze and manufacturer background restrictions can still affect long listening sessions. Review battery optimization and background permissions under Permissions and background. WakeLocks cannot bypass system restrictions.
 - Windows restores pending timer tasks through the current user's Task Scheduler. Waking from sleep depends on hardware and power policy. **Waking from shutdown and playback while signed out are not supported.**
 
-### My: listening statistics, history, and interests
+### Me: listening statistics, history, and interests
 
-Both the bottom menu and the landscape sidebar provide separate My and Settings entries after Playlists. Settings → General → Page display allows hiding My. Either visible My or Settings page can be set as the startup page. Bottom menu buttons share the available width equally.
+Both the bottom menu and the landscape sidebar provide separate Me and Settings entries after Playlists. Settings → General → Page display allows hiding Me. Either visible Me or Settings page can be set as the startup page. Bottom menu buttons share the available width equally.
 
-- **Listening time**: View actual listening time across local and online works by day, week, month, quarter, or year. Simultaneous sessions count once; pauses and buffering do not count, and playback speed does not multiply elapsed time. Older history is not used to invent past listening totals.
+- **Random pick** Play the suggested work directly on the Me page or select the refresh button in the card’s upper right corner for another pick.
+- **Listening time**: View actual listening time across local and online works by day, week, month, or year. Simultaneous sessions count once; pauses and buffering do not count, and playback speed does not multiply elapsed time. Older history is not used to invent past listening totals.
 - **Bar chart and heatmap**: Switch styles on the right of the date row; the last choice is remembered. The heatmap fills the available area with seven rows of larger cells, with the latest period at the bottom right. Color intensity follows the theme and increases with listening time.
 - **Dates and exact durations**: Click the date to enter a selection and scroll horizontally through past periods. Select a bar or cell to see its date range and exact duration. Windows also supports hover details, mouse dragging, wheel scrolling, and trackpad scrolling.
 - **Listening history**: Local and online works appear in a vertical list, ten per page, with the most recent first. Select the page number to jump within the displayed range. Swipe left on Android or right-click on Windows to delete an entry, then use Undo to restore it. Listening totals are preserved. Selecting an entry opens the work details and prioritizes an available local copy. Local titles follow the local-name display setting.

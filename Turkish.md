@@ -1,6 +1,6 @@
 [Doujin Audio](https://github.com/NameIess-art/Doujin-Audio/wiki)　 · 　[English](https://github.com/NameIess-art/Doujin-Audio/wiki/English) · [日本語](https://github.com/NameIess-art/Doujin-Audio/wiki/Japanese) · [Türkçe](https://github.com/NameIess-art/Doujin-Audio/wiki/Turkish)
 
-**İçindekiler**　[İndirme ve kurulum](#indirme-ve-kurulum) · [Ekran görüntüleri](#ekran-görüntüleri) · [Ana özellikler](#ana-özellikler) · [Desteklenen biçimler](#desteklenen-biçimler) · [Windows kullanımı](#windows-kullanımı) · [Uygulama içi güncellemeler ve gizlilik](#uygulama-içi-güncellemeler-ve-gizlilik) · [Sorun giderme](#sorun-giderme) · [Geliştirme ve sürümler](#geliştirme-ve-sürümler)
+**İçindekiler**　[İndirme ve kurulum](#i̇ndirme-ve-kurulum) · [Ekran görüntüleri](#ekran-görüntüleri) · [Ana özellikler](#ana-özellikler) · [Desteklenen biçimler](#desteklenen-biçimler) · [Windows kullanımı](#windows-kullanımı) · [Uygulama içi güncellemeler ve gizlilik](#uygulama-içi-güncellemeler-ve-gizlilik) · [Sorun giderme](#sorun-giderme) · [Geliştirme ve sürümler](#geliştirme-ve-sürümler)
 
 ## İndirme ve kurulum
 
@@ -64,7 +64,7 @@ Tam boyutta görmek için görseli seçin. Gösterilen eserler örnektir.
 
 ## Ana özellikler
 
-[Oynatma ve ses efektleri](#oynatma-ve-ses-efektleri) · [Altyazılar ve senaryolar](#altyazılar-ve-senaryolar) · [Yerel medya kitaplığı](#yerel-medya-kitaplığı) · [Toplu bilgi denetimi](#toplu-bilgi-denetimi) · [Yerel ağ ve WebDAV](#yerel-ağ-ve-webdav) · [Çevrimiçi kitaplık ve indirmeler](#çevrimiçi-kitaplık-ve-indirmeler) · [Zamanlayıcılar ve arka plan oynatma](#zamanlayıcılar-ve-arka-plan-oynatma) · [Android araçları ve uyku modu](#android-araçları-ve-uyku-modu) · [Ben](#ben) · [Dinleme geçmişi](#dinleme-geçmişi) · [Eser koleksiyonları](#eser-koleksiyonları) · [İlgi alanları ve hariç tutulanlar](#ilgi-alanları-ve-hariç-tutulanlar) · [Kişiselleştirme ve veri bakımı](#kişiselleştirme-ve-veri-bakımı) · [Yedekleme ve taşıma](#yedekleme-ve-taşıma)
+[Oynatma ve ses efektleri](#oynatma-ve-ses-efektleri) · [Altyazılar ve senaryolar](#altyazılar-ve-senaryolar) · [Yerel medya kitaplığı](#yerel-medya-kitaplığı) · [Toplu bilgi denetimi](#toplu-bilgi-denetimi) · [Yerel ağ ve WebDAV](#yerel-ağ-ve-webdav) · [Çevrimiçi kitaplık ve indirmeler](#çevrimiçi-kitaplık-ve-indirmeler) · [Zamanlayıcılar ve arka plan oynatma](#zamanlayıcılar-ve-arka-plan-oynatma) · [Android araçları ve uyku modu](#android-araçları-ve-uyku-modu) · [Ben](#ben) · [Dinleme geçmişi](#dinleme-geçmişi) · [Eser koleksiyonları](#eser-koleksiyonları) · [İlgi alanları ve hariç tutulanlar](#i̇lgi-alanları-ve-hariç-tutulanlar) · [Kişiselleştirme ve veri bakımı](#kişiselleştirme-ve-veri-bakımı) · [Yedekleme ve taşıma](#yedekleme-ve-taşıma)
 
 ### Oynatma ve ses efektleri
 
